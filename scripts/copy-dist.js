@@ -1,0 +1,7 @@
+// Yayınlanacak dosyaları dist/ klasörüne kopyalar (Cloudflare yalnızca dist/ yükler)
+const fs = require('fs');
+fs.rmSync('dist', { recursive: true, force: true });
+fs.mkdirSync('dist/assets', { recursive: true });
+fs.copyFileSync('index.html', 'dist/index.html');
+fs.copyFileSync('assets/site.css', 'dist/assets/site.css');
+console.log('dist/ hazır');
