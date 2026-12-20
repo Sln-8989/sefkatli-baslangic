@@ -3,6 +3,10 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sefkatlibaslangic",
   "compatibility_date": "2026-12-01",
+  // Panelde Build command boş olsa bile deploy öncesi derleme çalışsın
+  "build": {
+    "command": "npm run build"
+  },
   "assets": {
     "directory": "./dist"
   }
