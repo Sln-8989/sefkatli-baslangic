@@ -1,0 +1,11 @@
+{
+  "name": "sefkatli-baslangic",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/site.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./assets/site.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

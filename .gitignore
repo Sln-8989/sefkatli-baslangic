@@ -1,0 +1,7 @@
+﻿node_modules/
+.claude/
+
+# Yalnızca yerelde kalacak iç dosyalar
+inceleme-raporu.md
+orijinal.html
+paylasim-baglantisi.txt
