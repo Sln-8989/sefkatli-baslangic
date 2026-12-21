@@ -1,3 +1,15 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Bülten metinleri (Markdown'dan üretilen HTML) */
+@layer components {
+  .nl-prose h2 { @apply font-serif text-2xl font-semibold text-cocoa mt-10 mb-3; }
+  .nl-prose p { @apply text-cocoa leading-relaxed mb-4; }
+  .nl-prose ul { @apply list-disc pl-6 mb-4 space-y-1.5 text-cocoa; }
+  .nl-prose ol { @apply list-decimal pl-6 mb-4 space-y-1.5 text-cocoa; }
+  .nl-prose a { @apply text-sage-dark underline break-words; }
+  .nl-prose strong { @apply font-semibold; }
+  .nl-prose blockquote { @apply border-l-4 border-blush bg-blush-light/50 rounded-r-xl px-4 py-3 my-6 text-cocoa; }
+  .nl-prose blockquote p { @apply mb-0; }
+}

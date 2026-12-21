@@ -4,10 +4,12 @@
   "scripts": {
     "build:css": "tailwindcss -i ./src/input.css -o ./assets/site.css --minify",
     "watch:css": "tailwindcss -i ./src/input.css -o ./assets/site.css --watch",
-    "build": "npm run build:css && node scripts/copy-dist.js",
+    "build": "node scripts/build-newsletter.js && npm run build:css && node scripts/copy-dist.js",
+    "preview:drafts": "node scripts/build-newsletter.js --drafts && npm run build:css && node scripts/copy-dist.js",
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
+    "marked": "^15.0.12",
     "tailwindcss": "3.4.17",
     "wrangler": "^4.176.0"
   }
