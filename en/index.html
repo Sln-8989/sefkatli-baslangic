@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şefkatli Başlangıç | Evidence-Based Mother & Baby Guide</title>
+    <meta name="description" content="An evidence-based guide to pregnancy, birth and the newborn period, based on WHO, Cochrane, Turkish Neonatal Society and Turkish Ministry of Health sources.">
+
+    <!-- Compiled Tailwind CSS (npm run build:css) -->
+    <link rel="stylesheet" href="/assets/site.css">
+    <link rel="alternate" hreflang="tr" href="/">
+    <link rel="alternate" hreflang="en" href="/en/">
+    <!-- Google Fonts: Lora (Serif) & Nunito (Sans-Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+</head>
+<body class="bg-cream text-cocoa font-sans antialiased selection:bg-blush-light selection:text-cocoa">
+
+    <!-- Üst Bilgilendirme Şeridi -->
+    <div class="bg-sage-light text-sage-dark text-xs py-2 px-4 text-center font-semibold border-b border-sage/20">
+        🌿 Evidence-based content: the information in this guide follows Turkish Ministry of Health, Turkish Neonatal Society (TND), WHO and Cochrane guidance.
+    </div>
+
+    <!-- 1. Üst Menü (Header) -->
+    <header class="sticky top-0 z-50 bg-cream/95 backdrop-blur-md border-b border-creamDark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#ana-sayfa" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-full bg-blush-light flex items-center justify-center border border-blush/30 group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6 text-blush-dark" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif text-xl font-semibold text-cocoa block leading-none">Şefkatli Başlangıç</span>
+                        <span class="text-[11px] text-cocoa-muted tracking-wide uppercase font-semibold">Mother & Baby Guide</span>
+                    </div>
+                </a>
+
+                <!-- Masaüstü Menü -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-cocoa-muted">
+                    <a href="#ana-sayfa" class="hover:text-sage-dark transition-colors">Home</a>
+                    <a href="#dogum-yontemleri" class="hover:text-sage-dark transition-colors">Birth Options</a>
+                    <a href="#ilk-saatler" class="hover:text-sage-dark transition-colors">First Hours</a>
+                    <a href="#bebek-bakimi" class="hover:text-sage-dark transition-colors">Baby Care</a>
+                    <a href="#araclar" class="hover:text-sage-dark transition-colors">Tools</a>
+                    <a href="#kaynakca" class="hover:text-sage-dark transition-colors">References</a>
+                </nav>
+
+                <!-- Dil Seçimi -->
+                <a href="/" hreflang="tr" lang="tr" aria-label="Türkçe sürüm" class="ml-auto lg:ml-6 mr-2 lg:mr-0 px-3 py-2 rounded-xl text-sm font-bold text-sage-dark border border-sage/30 hover:bg-sage-light transition-colors">TR</a>
+
+                <!-- Mobil Hamburger Butonu -->
+                <button id="mobile-menu-btn" aria-label="Open menu" class="lg:hidden p-2.5 rounded-xl text-cocoa hover:bg-creamDark transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobil Menü Paneli -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-cream border-b border-creamDark px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#ana-sayfa" class="block py-2.5 px-3 rounded-xl font-semibold text-cocoa hover:bg-sage-light hover:text-sage-dark">Home</a>
+            <a href="#dogum-yontemleri" class="block py-2.5 px-3 rounded-xl font-semibold text-cocoa hover:bg-sage-light hover:text-sage-dark">Birth Options</a>
+            <a href="#ilk-saatler" class="block py-2.5 px-3 rounded-xl font-semibold text-cocoa hover:bg-sage-light hover:text-sage-dark">First Hours</a>
+            <a href="#bebek-bakimi" class="block py-2.5 px-3 rounded-xl font-semibold text-cocoa hover:bg-sage-light hover:text-sage-dark">Baby Care</a>
+            <a href="#araclar" class="block py-2.5 px-3 rounded-xl font-semibold text-cocoa hover:bg-sage-light hover:text-sage-dark">Tools</a>
+            <a href="#kaynakca" class="block py-2.5 px-3 rounded-xl font-semibold text-cocoa hover:bg-sage-light hover:text-sage-dark">References</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Karşılama Alanı (Hero) -->
+        <section id="ana-sayfa" class="relative overflow-hidden py-14 sm:py-20 lg:py-24">
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-blush-light rounded-full blur-3xl opacity-70 pointer-events-none"></div>
+            <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-sage-light rounded-full blur-3xl opacity-70 pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-7 text-center lg:text-left">
+                        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sage-light text-sage-dark text-xs font-bold tracking-wide uppercase mb-6">
+                            <span>📚</span> Trustworthy Guidance from Current Guidelines
+                        </span>
+                        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-cocoa leading-tight mb-6">
+                            Evidence-Based Information, <span class="text-sage-dark italic">Compassionate Support</span>
+                        </h1>
+                        <p class="text-lg text-cocoa-muted leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+                            Your clear, warm and reliable guide to pregnancy, birth and the newborn period, based on research and national and international health guidelines.
+                        </p>
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                            <a href="#dogum-yontemleri" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-sage text-white font-bold shadow-md hover:bg-sage-dark transition-all text-center">
+                                Explore Birth Options
+                            </a>
+                            <a href="#araclar" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white text-cocoa font-bold border border-creamDark shadow-sm hover:border-blush hover:bg-blush-light/40 transition-all text-center">
+                                Open Birth Tools
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Sağ SVG İllüstrasyon -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-full max-w-md aspect-square bg-white rounded-[3rem] p-8 shadow-xl shadow-cocoa/5 border border-creamDark flex items-center justify-center">
+                            <svg viewBox="0 0 400 400" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="200" cy="200" r="155" fill="#FBF0EE" />
+                                <circle cx="235" cy="145" r="95" fill="#EBF2EE" opacity="0.85" />
+                                <path d="M165 320 C165 250, 170 210, 200 190 C230 170, 260 195, 255 245 C250 285, 235 320, 235 320" fill="#7D9D8B" opacity="0.9"/>
+                                <circle cx="205" cy="148" r="34" fill="#F5D7C4"/>
+                                <path d="M170 150 C168 108, 222 98, 240 130 C248 144, 244 166, 236 176 C238 152, 218 128, 194 134 C182 137, 174 144, 170 150 Z" fill="#5B463F"/>
+                                <path d="M196 156 Q204 163 212 155" stroke="#8C6257" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                                <ellipse cx="182" cy="245" rx="46" ry="30" transform="rotate(-18 182 245)" fill="#FAF7F2" stroke="#E2A59B" stroke-width="3"/>
+                                <circle cx="152" cy="222" r="20" fill="#F8E2D4"/>
+                                <path d="M144 221 Q150 225 156 220" stroke="#8C6257" stroke-width="2" fill="none" stroke-linecap="round"/>
+                                <path d="M165 182 C165 174, 155 174, 155 182 C155 189, 165 196, 165 196 C165 196, 175 189, 175 182 C175 174, 165 174, 165 182 Z" fill="#E2A59B"/>
+                                <path d="M290 250 Q315 235 310 210 Q285 225 290 250 Z" fill="#7D9D8B" opacity="0.6"/>
+                                <path d="M100 280 Q80 265 88 242 Q110 255 100 280 Z" fill="#E2A59B" opacity="0.7"/>
+                            </svg>
+                            <div class="absolute -bottom-4 -left-4 bg-white px-5 py-3 rounded-2xl shadow-lg border border-creamDark flex items-center gap-3">
+                                <span class="text-2xl">🩺</span>
+                                <div>
+                                    <p class="text-xs font-bold text-cocoa">Science-Based</p>
+                                    <p class="text-[11px] text-cocoa-muted">WHO • TND • Cochrane</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Normal Doğum vs. Prenses Doğum (Epidural Analjezi) -->
+        <section id="dogum-yontemleri" class="py-16 sm:py-24 bg-creamDark/40 border-y border-creamDark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="text-xs font-bold uppercase tracking-widest text-sage-dark">Based on Cochrane Reviews</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-cocoa mt-2 mb-4">Unmedicated Birth vs. Birth with an Epidural</h2>
+                    <p class="text-cocoa-muted">Objective information from systematic reviews to help you discuss pain relief options with your doctor or midwife.</p>
+                </div>
+
+                <!-- Kartlar -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+                    <!-- Normal Doğum Kartı -->
+                    <div class="bg-white rounded-3xl p-8 border-2 border-sage/30 shadow-sm">
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-4 py-1.5 rounded-full bg-sage-light text-sage-dark text-xs font-bold uppercase tracking-wider">Physiological Birth</span>
+                            <span class="text-3xl">🌿</span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-semibold text-cocoa mb-3">Unmedicated Vaginal Birth</h3>
+                        <p class="text-sm text-cocoa-muted leading-relaxed mb-5">
+                            Birth with the mother’s own contractions and non-drug ways of coping with pain (breathing, movement, a warm shower, massage).
+                        </p>
+                        <ul class="space-y-3 text-sm text-cocoa">
+                            <li class="flex gap-3"><span class="text-sage-dark font-bold">✓</span> No medication side effects; the mother keeps full freedom of movement.</li>
+                            <li class="flex gap-3"><span class="text-sage-dark font-bold">✓</span> Recovery and getting up after birth are usually very quick.</li>
+                            <li class="flex gap-3"><span class="text-sage-dark font-bold">✓</span> Skin-to-skin contact and the first breastfeed can start right after birth.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Prenses Doğum Kartı -->
+                    <div class="bg-white rounded-3xl p-8 border-2 border-blush/40 shadow-sm">
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-4 py-1.5 rounded-full bg-blush-light text-blush-dark text-xs font-bold uppercase tracking-wider">Epidural Analgesia</span>
+                            <span class="text-3xl">👑</span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-semibold text-cocoa mb-3">Birth with an Epidural</h3>
+                        <p class="text-sm text-cocoa-muted leading-relaxed mb-4">
+                            A birth with an epidural is still a <strong>vaginal birth</strong>; the difference is that pain is reduced with epidural analgesia (known in Turkey as “princess birth”). The catheter is usually placed in the lower back at the <strong>L3–L4 (or L2–L3 / L4–L5) level</strong>; relief begins within 10–20 minutes and full effect takes about <strong>20–30 minutes</strong>. With a low-dose local anaesthetic and a very low dose of opioid, some women can stay actively involved and keep some mobility.
+                        </p>
+                        <div class="bg-blush-light/50 border border-blush/30 rounded-2xl p-4 text-sm text-cocoa space-y-2">
+                            <p><strong>Benefits and side effects (Cochrane, 2018):</strong> It relieves labour pain clearly better than non-drug methods and other medications. On the other hand, <strong>low blood pressure, fever, difficulty passing urine and temporary leg numbness/weakness</strong> are more common, and <strong>the pushing stage may last longer</strong>. With today’s low-dose techniques (studies after 2005), there was no difference in the need for vacuum or forceps.</p>
+                            <p><strong>Caesarean birth and the baby:</strong> No significant difference was shown between women with and without an epidural in <strong>caesarean rates</strong> or babies’ <strong>5-minute Apgar scores</strong>. Combined spinal-epidural (CSE) and traditional epidurals did not differ on these outcomes either.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Karşılaştırma Tablosu -->
+                <div class="bg-white rounded-3xl border border-creamDark shadow-sm overflow-hidden">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse min-w-[600px]">
+                            <thead>
+                                <tr class="bg-creamDark/60 text-cocoa text-xs uppercase tracking-wider">
+                                    <th class="py-4 px-6 font-bold">Feature</th>
+                                    <th class="py-4 px-6 font-bold text-sage-dark">Unmedicated Birth</th>
+                                    <th class="py-4 px-6 font-bold text-blush-dark">With an Epidural</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-creamDark text-sm">
+                                <tr>
+                                    <td class="py-4 px-6 font-bold text-cocoa">Pain relief</td>
+                                    <td class="py-4 px-6 text-cocoa-muted">Breathing, massage, warm water and other non-drug methods</td>
+                                    <td class="py-4 px-6 text-cocoa-muted">Low-dose local anaesthetic + opioid at the L3–L4 level</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4 px-6 font-bold text-cocoa">Onset</td>
+                                    <td class="py-4 px-6 text-cocoa-muted">Immediate (no medication)</td>
+                                    <td class="py-4 px-6 text-cocoa-muted">Full effect in about 20–30 minutes</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4 px-6 font-bold text-cocoa">Mobility & involvement</td>
+                                    <td class="py-4 px-6 text-cocoa-muted">Full freedom of movement</td>
+                                    <td class="py-4 px-6 text-cocoa-muted">With low-dose techniques, some women can stay active</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4 px-6 font-bold text-cocoa">Possible side effects</td>
+                                    <td class="py-4 px-6 text-cocoa-muted">No medication side effects</td>
+                                    <td class="py-4 px-6 text-cocoa-muted">Low blood pressure, fever, itching, difficulty passing urine; pushing stage may be longer</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4 px-6 font-bold text-cocoa">Effect on the baby</td>
+                                    <td class="py-4 px-6 text-cocoa-muted">No medication exposure</td>
+                                    <td class="py-4 px-6 text-cocoa-muted">No significant difference in Apgar scores</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Doğum Anı ve İlk Saatler (TND & T.C. Sağlık Bakanlığı) -->
+        <section id="ilk-saatler" class="py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="text-xs font-bold uppercase tracking-widest text-sage-dark">Turkish Neonatal Society & Ministry of Health</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-cocoa mt-2 mb-4">Birth and the First Hours</h2>
+                    <p class="text-cocoa-muted">Key practices in a newborn’s first moments, according to the Turkish Neonatal Society (TND) Delivery Room Management Guideline and the Turkish Ministry of Health.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Kart 1: Isı -->
+                    <div class="bg-white rounded-3xl p-6 border border-creamDark shadow-sm hover:border-sage transition-colors">
+                        <div class="w-12 h-12 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center text-2xl mb-4">🌡️</div>
+                        <h3 class="font-serif text-lg font-semibold text-cocoa mb-2">Delivery Room Temperature (23–25°C)</h3>
+                        <p class="text-sm text-cocoa-muted leading-relaxed">
+                            The delivery room should be <strong>23–25°C</strong>. Because the risk of death rises with every degree a newborn’s temperature falls below <strong>36.5°C</strong>, the baby should be dried with warm, dry towels and given a hat right after birth.
+                        </p>
+                    </div>
+
+                    <!-- Kart 2: Kordon -->
+                    <div class="bg-white rounded-3xl p-6 border border-creamDark shadow-sm hover:border-blush transition-colors">
+                        <div class="w-12 h-12 rounded-2xl bg-blush-light text-blush-dark flex items-center justify-center text-2xl mb-4">⏳</div>
+                        <h3 class="font-serif text-lg font-semibold text-cocoa mb-2">Delayed Cord Clamping</h3>
+                        <p class="text-sm text-cocoa-muted leading-relaxed">
+                            For healthy term babies who do not need resuscitation, waiting <strong>at least 30–60 seconds</strong> before clamping the umbilical cord is recommended. For stable preterm babies, the current TND recommendation is <strong>at least 60 seconds</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Kart 3: Göbek Bakımı -->
+                    <div class="bg-white rounded-3xl p-6 border border-creamDark shadow-sm hover:border-sage transition-colors">
+                        <div class="w-12 h-12 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center text-2xl mb-4">🩹</div>
+                        <h3 class="font-serif text-lg font-semibold text-cocoa mb-2">Umbilical Cord Care</h3>
+                        <p class="text-sm text-cocoa-muted leading-relaxed">
+                            When the cord is cut under sterile hospital conditions, no antiseptic is needed; <strong>keeping it clean, dry and uncovered</strong> is enough. Iodine-based antiseptics should be avoided because they can affect the baby’s thyroid function.
+                        </p>
+                    </div>
+
+                    <!-- Kart 4: Ten Tene Temas -->
+                    <div class="bg-white rounded-3xl p-6 border border-creamDark shadow-sm hover:border-blush transition-colors">
+                        <div class="w-12 h-12 rounded-2xl bg-blush-light text-blush-dark flex items-center justify-center text-2xl mb-4">🤱</div>
+                        <h3 class="font-serif text-lg font-semibold text-cocoa mb-2">Skin-to-Skin Contact</h3>
+                        <p class="text-sm text-cocoa-muted leading-relaxed">
+                            Healthy term babies should be placed on the mother’s chest, facing her, for skin-to-skin contact right after birth.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Bebek Bakımı ve Güvenli Uyku (WHO & SIDS Önleme) -->
+        <section id="bebek-bakimi" class="py-16 sm:py-24 bg-creamDark/40 border-y border-creamDark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="text-xs font-bold uppercase tracking-widest text-blush-dark">WHO & SIDS Prevention Guidance</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-cocoa mt-2 mb-4">Baby Care and Safe Sleep</h2>
+                    <p class="text-cocoa-muted">World Health Organization (WHO) sleep recommendations and the ABC rule for reducing the risk of Sudden Infant Death Syndrome (SIDS).</p>
+                </div>
+
+                <!-- Güvenli Uyku ABC Kuralı Kartları -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14">
+                    <div class="bg-white rounded-3xl p-7 border border-creamDark shadow-sm">
+                        <div class="w-12 h-12 rounded-full bg-sage text-white font-serif text-2xl font-bold flex items-center justify-center mb-4">A</div>
+                        <h3 class="font-serif text-xl font-semibold text-cocoa mb-2">Alone</h3>
+                        <p class="text-sm text-cocoa-muted leading-relaxed">
+                            The baby should sleep <strong>alone</strong> in their sleep space; soft items such as pillows, thick blankets, toys or bumpers should be kept out because of the risk of suffocation and overheating.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-7 border border-creamDark shadow-sm">
+                        <div class="w-12 h-12 rounded-full bg-blush text-white font-serif text-2xl font-bold flex items-center justify-center mb-4">B</div>
+                        <h3 class="font-serif text-xl font-semibold text-cocoa mb-2">Back</h3>
+                        <p class="text-sm text-cocoa-muted leading-relaxed">
+                            Always place the baby <strong>on their back</strong> for every sleep. Sleeping on the tummy or side clearly increases the risk of Sudden Infant Death Syndrome (SIDS).
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-7 border border-creamDark shadow-sm">
+                        <div class="w-12 h-12 rounded-full bg-cocoa text-white font-serif text-2xl font-bold flex items-center justify-center mb-4">C</div>
+                        <h3 class="font-serif text-xl font-semibold text-cocoa mb-2">Crib</h3>
+                        <p class="text-sm text-cocoa-muted leading-relaxed">
+                            Use the baby’s own crib, with a firm, flat surface and only a fitted sheet. For the first months, keep the crib <strong>in the parents’ room</strong>. To prevent overheating, keep the room cool (usually <strong>18–22°C</strong> is suggested) and do not overdress the baby.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Ay Ay Gelişim & WHO Uyku Süreleri Sekmeleri -->
+                <div class="max-w-4xl mx-auto">
+                    <div class="flex flex-wrap justify-center gap-3 mb-6">
+                        <button onclick="switchBabyTab('0-3')" id="baby-tab-0-3" class="baby-tab px-6 py-2.5 rounded-full text-sm font-bold bg-sage text-white shadow-sm transition-all">0–3 months</button>
+                        <button onclick="switchBabyTab('4-11')" id="baby-tab-4-11" class="baby-tab px-6 py-2.5 rounded-full text-sm font-bold bg-white text-cocoa-muted border border-creamDark hover:border-sage transition-all">4–11 months</button>
+                        <button onclick="switchBabyTab('12-24')" id="baby-tab-12-24" class="baby-tab px-6 py-2.5 rounded-full text-sm font-bold bg-white text-cocoa-muted border border-creamDark hover:border-sage transition-all">12–24 months</button>
+                    </div>
+                    <div id="baby-content" class="bg-white rounded-3xl p-8 border border-creamDark shadow-sm grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Etkileşimli Araçlar Bölümü -->
+        <section id="araclar" class="py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-xs font-bold uppercase tracking-widest text-sage-dark">Practical Helpers</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-cocoa mt-2 mb-4">Birth Preparation Tools</h2>
+                    <p class="text-cocoa-muted">Your hospital bag list is saved in your browser; the contraction timer tracks length and frequency as you go.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <!-- Araç 1: localStorage Doğum Çantası Listesi -->
+                    <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-creamDark shadow-sm">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                            <div>
+                                <h3 class="font-serif text-2xl font-semibold text-cocoa">🎒 Hospital Bag Checklist</h3>
+                                <p class="text-xs text-cocoa-muted mt-1">Tick items for mother, baby and birth partner, or add your own.</p>
+                            </div>
+                            <span id="bag-progress-text" class="text-sm font-bold text-sage-dark">0% Ready</span>
+                        </div>
+
+                        <div class="w-full h-3 bg-creamDark rounded-full overflow-hidden mb-6">
+                            <div id="bag-progress-bar" class="h-full bg-sage rounded-full transition-all duration-300" style="width: 0%"></div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <button onclick="switchBagTab('anne')" id="tab-anne" class="bag-tab px-4 py-2 rounded-xl text-sm font-bold bg-sage text-white transition-colors">For Mother</button>
+                            <button onclick="switchBagTab('bebek')" id="tab-bebek" class="bag-tab px-4 py-2 rounded-xl text-sm font-bold bg-cream text-cocoa-muted hover:bg-creamDark transition-colors">For Baby</button>
+                            <button onclick="switchBagTab('refakatci')" id="tab-refakatci" class="bag-tab px-4 py-2 rounded-xl text-sm font-bold bg-cream text-cocoa-muted hover:bg-creamDark transition-colors">For Partner</button>
+                        </div>
+
+                        <ul id="bag-list" class="space-y-2.5 mb-6 max-h-80 overflow-y-auto pr-1"></ul>
+
+                        <form id="add-bag-item-form" class="flex gap-2">
+                            <input type="text" id="new-bag-item" placeholder="Add a new item..." class="flex-1 px-4 py-3 rounded-xl bg-cream border border-creamDark text-sm focus:outline-none focus:border-sage">
+                            <button type="submit" class="px-5 py-3 rounded-xl bg-blush text-white font-bold text-sm hover:bg-blush-dark transition-colors">Add</button>
+                        </form>
+                    </div>
+
+                    <!-- Araç 2: Kasılma (Sancı) Sayacı -->
+                    <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-creamDark shadow-sm">
+                        <div class="mb-6">
+                            <h3 class="font-serif text-2xl font-semibold text-cocoa">⏱️ Contraction Timer</h3>
+                            <p class="text-xs text-cocoa-muted mt-1">Press start when a contraction begins and stop when it ends. Records are saved in this browser.</p>
+                            <p class="text-xs text-blush-dark font-semibold mt-2">If your waters break, you are bleeding, your baby is moving less, or the pain is constant, contact your hospital straight away without waiting for the timer.</p>
+                        </div>
+
+                        <div class="bg-cream rounded-2xl p-6 text-center mb-6 border border-creamDark">
+                            <div id="timer-status" class="text-xs font-bold uppercase tracking-wider text-cocoa-muted mb-2">Ready</div>
+                            <div id="timer-display" class="font-serif text-5xl font-semibold text-cocoa tabular-nums">00:00</div>
+                        </div>
+
+                        <div class="flex gap-3 mb-6">
+                            <button id="timer-toggle-btn" onclick="toggleContraction()" class="flex-1 py-4 rounded-2xl bg-sage text-white font-bold shadow-sm hover:bg-sage-dark transition-all">
+                                Start Contraction
+                            </button>
+                            <button onclick="resetContractions()" class="px-5 py-4 rounded-2xl bg-cream text-cocoa-muted font-bold border border-creamDark hover:bg-creamDark transition-colors">
+                                Clear
+                            </button>
+                        </div>
+
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-cocoa-muted mb-3">Previous Contractions</h4>
+                            <div id="contraction-history" class="space-y-2 max-h-56 overflow-y-auto text-sm">
+                                <p class="text-cocoa-muted text-xs italic py-4 text-center">No records yet.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Sıkça Sorulan Sorular (Akordeon) -->
+        <section class="py-16 sm:py-20 bg-sage-light/40 border-y border-sage/20">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="font-serif text-3xl font-semibold text-cocoa text-center mb-8">Frequently Asked Questions</h2>
+                <div class="space-y-3">
+                    <div class="bg-white rounded-2xl border border-creamDark overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-cocoa hover:bg-cream/50">
+                            <span>Does an epidural affect the risk of caesarean birth or the baby’s Apgar score?</span>
+                            <span class="faq-icon text-sage-dark text-xl">+</span>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 text-sm text-cocoa-muted leading-relaxed">
+                            According to a Cochrane systematic review (2018), there was no significant difference in caesarean rates or babies’ 5-minute Apgar scores between women who had an epidural and those who did not. However, the pushing stage may last longer, and low blood pressure, fever and difficulty passing urine are more common. Combined spinal-epidural (CSE) and traditional epidurals also did not differ in caesarean rates or Apgar scores.
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-creamDark overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-cocoa hover:bg-cream/50">
+                            <span>Why isn’t the umbilical cord cut straight away?</span>
+                            <span class="faq-icon text-sage-dark text-xl">+</span>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 text-sm text-cocoa-muted leading-relaxed">
+                            Waiting before cutting the cord lets blood from the placenta pass to the baby, so haemoglobin and iron stores are higher in the first months. The TND Delivery Room Management Guideline (2021) recommends waiting at least 30–60 seconds for term babies who do not need resuscitation; for stable preterm babies the current TND recommendation is at least 60 seconds.
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-creamDark overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-cocoa hover:bg-cream/50">
+                            <span>Should I use an antiseptic or iodine solution on the umbilical cord?</span>
+                            <span class="faq-icon text-sage-dark text-xl">+</span>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 text-sm text-cocoa-muted leading-relaxed">
+                            No. When the cord is cut under sterile hospital conditions, no antiseptic is needed; keeping it clean, dry and uncovered is enough. Iodine-based antiseptics should be avoided because they can affect thyroid function.
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-creamDark overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-cocoa hover:bg-cream/50">
+                            <span>What room temperature and sleep position are safest for my baby?</span>
+                            <span class="faq-icon text-sage-dark text-xl">+</span>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 text-sm text-cocoa-muted leading-relaxed">
+                            For every sleep, place the baby Alone, on their Back, in a firm, flat Crib. Keep the room cool (usually 18–22°C is suggested), do not overdress the baby and keep their head uncovered.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Anne Günlükleri & Bülten -->
+        <section class="py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-cocoa mb-3">Key Points</h2>
+                    <p class="text-cocoa-muted">The three most important messages of this guide, in brief.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+                    <article class="bg-white rounded-3xl p-6 border border-creamDark shadow-sm">
+                        <span class="inline-block px-3 py-1 rounded-full bg-blush-light text-blush-dark text-xs font-bold mb-3">Epidural Analgesia</span>
+                        <p class="text-sm text-cocoa-muted mb-2">It usually takes full effect in 20–30 minutes. Talk through the benefits and possible side effects with your doctor or midwife before labour.</p>
+                    </article>
+                    <article class="bg-white rounded-3xl p-6 border border-creamDark shadow-sm">
+                        <span class="inline-block px-3 py-1 rounded-full bg-sage-light text-sage-dark text-xs font-bold mb-3">First Hours</span>
+                        <p class="text-sm text-cocoa-muted mb-2">Skin-to-skin contact right after birth keeps the baby warm and helps breastfeeding. The cord is kept dry and uncovered.</p>
+                    </article>
+                    <article class="bg-white rounded-3xl p-6 border border-creamDark shadow-sm">
+                        <span class="inline-block px-3 py-1 rounded-full bg-creamDark text-cocoa text-xs font-bold mb-3">Safe Sleep</span>
+                        <p class="text-sm text-cocoa-muted mb-2">Alone, on their back, in their own crib. No pillows, toys, thick blankets or bumpers in the crib.</p>
+                    </article>
+                </div>
+
+                <!-- Bülten Kayıt -->
+                <div class="bg-creamDark/60 rounded-3xl p-8 sm:p-10 border border-creamDark text-center max-w-3xl mx-auto">
+                    <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-cocoa mb-3">Evidence-Based Newsletter</h3>
+                    <p class="text-sm text-cocoa-muted mb-6">Our monthly email newsletter with guideline updates and evidence-based mother-and-baby tips is being prepared.</p>
+                    <span class="inline-block px-5 py-2.5 rounded-xl bg-white border border-creamDark text-sm font-bold text-sage-dark">🌸 Coming soon</span>
+                    <p class="text-xs text-cocoa-muted mt-4">This page does not collect email addresses yet.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Bilimsel Kaynakça ve Bilgilendirme -->
+        <section id="kaynakca" class="py-14 bg-white border-t border-creamDark">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-8">
+                    <span class="text-xs font-bold uppercase tracking-widest text-sage-dark">Our Sources</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-cocoa mt-1">References and Disclaimer</h2>
+                </div>
+
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-cocoa-muted mb-8">
+                    <li class="p-4 rounded-2xl bg-cream border border-creamDark">
+                        <strong class="text-cocoa block mb-1">1. Republic of Türkiye Ministry of Health</strong>
+                        Clinical Guideline on Labour Management for Midwives (2025, in Turkish). <a class="text-sage-dark underline" href="https://www.tjod.org/wp-content/uploads/2025/05/ebelere-yonnormldogumeylemyon22052025pdf.pdf" target="_blank" rel="noopener">PDF (TJOD archive)</a>
+                    </li>
+                    <li class="p-4 rounded-2xl bg-cream border border-creamDark">
+                        <strong class="text-cocoa block mb-1">2. Turkish Neonatal Society (TND)</strong>
+                        Delivery Room Management Guideline, 2021 update (in Turkish). <a class="text-sage-dark underline" href="https://neonatology.org.tr/uploads/content/tan%C4%B1-tedavi/6_min.pdf" target="_blank" rel="noopener">PDF</a> · RDS and Surfactant Treatment Guideline 2026 (cord clamping in preterm babies; in Turkish). <a class="text-sage-dark underline" href="https://neonatology.org.tr/uploads/tnd_rds_kilavuz_2026_05_06.2026-.pdf" target="_blank" rel="noopener">PDF</a>
+                    </li>
+                    <li class="p-4 rounded-2xl bg-cream border border-creamDark">
+                        <strong class="text-cocoa block mb-1">3. World Health Organization (WHO), 2019</strong>
+                        Guidelines on Physical Activity, Sedentary Behaviour and Sleep for Children under 5 Years of Age. <a class="text-sage-dark underline" href="https://www.who.int/publications/i/item/9789241550536" target="_blank" rel="noopener">who.int</a>
+                    </li>
+                    <li class="p-4 rounded-2xl bg-cream border border-creamDark">
+                        <strong class="text-cocoa block mb-1">4. World Health Organization (WHO), 2014</strong>
+                        Guideline: Delayed Umbilical Cord Clamping for Improved Maternal and Infant Health and Nutrition Outcomes. <a class="text-sage-dark underline" href="https://www.who.int/publications/i/item/9789241508209" target="_blank" rel="noopener">who.int</a>
+                    </li>
+                    <li class="p-4 rounded-2xl bg-cream border border-creamDark">
+                        <strong class="text-cocoa block mb-1">5. Anim-Somuah M, et al. Cochrane, 2018</strong>
+                        Epidural versus non-epidural or no analgesia for pain management in labour. <a class="text-sage-dark underline" href="https://doi.org/10.1002/14651858.CD000331.pub4" target="_blank" rel="noopener">CD000331</a>
+                    </li>
+                    <li class="p-4 rounded-2xl bg-cream border border-creamDark">
+                        <strong class="text-cocoa block mb-1">6. Simmons SW, et al. Cochrane, 2012</strong>
+                        Combined spinal-epidural versus epidural analgesia in labour. <a class="text-sage-dark underline" href="https://doi.org/10.1002/14651858.CD003401.pub3" target="_blank" rel="noopener">CD003401</a>
+                    </li>
+                    <li class="p-4 rounded-2xl bg-cream border border-creamDark md:col-span-2">
+                        <strong class="text-cocoa block mb-1">7. Moon RY, et al. American Academy of Pediatrics, 2022</strong>
+                        Sleep-Related Infant Deaths: Updated 2022 Recommendations for Reducing Infant Deaths in the Sleep Environment. <a class="text-sage-dark underline" href="https://doi.org/10.1542/peds.2022-057990" target="_blank" rel="noopener">Pediatrics 2022;150(1)</a>
+                    </li>
+                </ul>
+
+                <div class="p-5 rounded-2xl bg-blush-light/60 border border-blush/30 text-center text-sm text-cocoa">
+                    <strong>Medical disclaimer:</strong> The content on this site is for information only; please see your doctor or midwife for diagnosis and treatment.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-cream border-t border-creamDark py-8 text-center text-xs text-cocoa-muted">
+        <p class="font-serif text-base font-semibold text-cocoa mb-1">Şefkatli Başlangıç</p>
+        <p>© 2026 Mother & Baby Guide. All rights reserved.</p>
+    </footer>
+
+    <!-- Etkileşimli JavaScript -->
+    <script>
+        // --- 1. Mobil Menü ---
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // --- 2. WHO Ay Ay Uyku & Bakım Sekmeleri ---
+        const babyCareData = {
+            '0-3': [
+                { icon: '💤', title: 'WHO Sleep: 14–17 Hours', desc: 'Babies aged 0–3 months are recommended to sleep 14–17 hours a day in total, in short periods spread across day and night.' },
+                { icon: '🩹', title: 'Care & First Check-ups', desc: 'Keep the cord dry and uncovered. For safe sleep, place the baby on their back for every sleep (ABC rule).' }
+            ],
+            '4-11': [
+                { icon: '🌙', title: 'WHO Sleep: 12–16 Hours', desc: 'Babies aged 4–11 months are recommended 12–16 hours of sleep a day, including naps. Keep the room cool (usually 18–22°C is suggested).' },
+                { icon: '🧸', title: 'Development & Safety', desc: 'As the baby starts rolling and sitting, keep pillows, toys and bumpers out of the crib.' }
+            ],
+            '12-24': [
+                { icon: '😴', title: 'WHO Sleep: 11–14 Hours', desc: 'For children aged 12–24 months, 11–14 hours of regular sleep a day, including naps, supports development.' },
+                { icon: '🏡', title: 'A Regular Routine', desc: 'A consistent bedtime, a calm evening routine and a cool, quiet, dim room help good sleep.' }
+            ]
+        };
+
+        function switchBabyTab(tab) {
+            document.querySelectorAll('.baby-tab').forEach(btn => {
+                btn.classList.remove('bg-sage', 'text-white', 'shadow-sm');
+                btn.classList.add('bg-white', 'text-cocoa-muted', 'border', 'border-creamDark');
+            });
+            const activeBtn = document.getElementById('baby-tab-' + tab);
+            activeBtn.classList.add('bg-sage', 'text-white', 'shadow-sm');
+            activeBtn.classList.remove('bg-white', 'text-cocoa-muted', 'border', 'border-creamDark');
+
+            document.getElementById('baby-content').innerHTML = babyCareData[tab].map(item => `
+                <div class="p-6 rounded-2xl bg-cream/60 border border-creamDark">
+                    <div class="text-3xl mb-3">${item.icon}</div>
+                    <h4 class="font-serif text-lg font-semibold text-cocoa mb-2">${item.title}</h4>
+                    <p class="text-sm text-cocoa-muted leading-relaxed">${item.desc}</p>
+                </div>
+            `).join('');
+        }
+
+        // --- 3. SSS Akordeon ---
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('.faq-icon');
+            const isHidden = content.classList.contains('hidden');
+            content.classList.toggle('hidden');
+            icon.textContent = isHidden ? '−' : '+';
+        }
+
+        // --- 4. Doğum Çantası Kontrol Listesi (localStorage) ---
+        const defaultBagData = {
+            anne: [
+                { id: 1, text: 'Comfortable front-opening nightdress / pyjamas (2)', checked: false },
+                { id: 2, text: 'Dressing gown and non-slip slippers', checked: false },
+                { id: 3, text: 'Nursing bra and breast pads', checked: false },
+                { id: 4, text: 'ID, pregnancy notes and test results', checked: false }
+            ],
+            bebek: [
+                { id: 5, text: 'Newborn hat (to prevent heat loss)', checked: false },
+                { id: 6, text: 'Cotton going-home outfit (2 sets)', checked: false },
+                { id: 7, text: 'Newborn nappies and water-based wipes', checked: false },
+                { id: 8, text: 'Thin cotton blanket and infant car seat', checked: false }
+            ],
+            refakatci: [
+                { id: 9, text: 'Spare comfortable clothes and slippers', checked: false },
+                { id: 10, text: 'Phone charger / power bank', checked: false },
+                { id: 11, text: 'Water bottle and healthy snacks', checked: false }
+            ]
+        };
+
+        function loadJSON(key, fallback) {
+            try {
+                const v = JSON.parse(localStorage.getItem(key));
+                return v ?? fallback;
+            } catch (e) {
+                return fallback;
+            }
+        }
+        function saveJSON(key, value) {
+            try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* depolama kapalı olabilir */ }
+        }
+
+        let bagData = loadJSON('sefkatli_bag_en_v1', structuredClone(defaultBagData));
+        ['anne', 'bebek', 'refakatci'].forEach(k => { if (!Array.isArray(bagData[k])) bagData[k] = structuredClone(defaultBagData[k]); });
+        let currentBagTab = 'anne';
+
+        function saveBagData() {
+            saveJSON('sefkatli_bag_en_v1', bagData);
+        }
+
+        function switchBagTab(tab) {
+            currentBagTab = tab;
+            document.querySelectorAll('.bag-tab').forEach(btn => {
+                btn.classList.remove('bg-sage', 'text-white');
+                btn.classList.add('bg-cream', 'text-cocoa-muted');
+            });
+            const activeBtn = document.getElementById('tab-' + tab);
+            activeBtn.classList.add('bg-sage', 'text-white');
+            activeBtn.classList.remove('bg-cream', 'text-cocoa-muted');
+            renderBagList();
+        }
+
+        function renderBagList() {
+            const listEl = document.getElementById('bag-list');
+            listEl.innerHTML = '';
+            bagData[currentBagTab].forEach(item => {
+                const li = document.createElement('li');
+                li.className = 'flex items-center justify-between gap-3 p-3 rounded-xl bg-cream/60 border border-creamDark';
+                // Kullanıcı metni HTML olarak işlenmesin diye DOM ile kuruluyor
+                const label = document.createElement('label');
+                label.className = 'flex items-center gap-3 cursor-pointer flex-1';
+                const cb = document.createElement('input');
+                cb.type = 'checkbox';
+                cb.checked = item.checked;
+                cb.className = 'w-5 h-5 accent-sage rounded cursor-pointer';
+                cb.addEventListener('change', () => toggleBagItem(item.id));
+                const span = document.createElement('span');
+                span.className = 'text-sm ' + (item.checked ? 'line-through text-cocoa-muted' : 'text-cocoa font-medium');
+                span.textContent = item.text;
+                label.append(cb, span);
+                const del = document.createElement('button');
+                del.type = 'button';
+                del.className = 'w-10 h-10 shrink-0 rounded-lg flex items-center justify-center text-cocoa-muted hover:text-blush-dark hover:bg-blush-light text-sm font-bold';
+                del.setAttribute('aria-label', 'Delete item');
+                del.textContent = '✕';
+                del.addEventListener('click', () => deleteBagItem(item.id));
+                li.append(label, del);
+                listEl.appendChild(li);
+            });
+            updateBagProgress();
+        }
+
+        function toggleBagItem(id) {
+            const item = bagData[currentBagTab].find(i => i.id === id);
+            if (item) {
+                item.checked = !item.checked;
+                saveBagData();
+                renderBagList();
+            }
+        }
+
+        function deleteBagItem(id) {
+            bagData[currentBagTab] = bagData[currentBagTab].filter(i => i.id !== id);
+            saveBagData();
+            renderBagList();
+        }
+
+        function updateBagProgress() {
+            const allItems = [...bagData.anne, ...bagData.bebek, ...bagData.refakatci];
+            const checkedCount = allItems.filter(i => i.checked).length;
+            const percent = allItems.length === 0 ? 0 : Math.round((checkedCount / allItems.length) * 100);
+            document.getElementById('bag-progress-bar').style.width = percent + '%';
+            document.getElementById('bag-progress-text').textContent = `${percent}% Ready (${checkedCount}/${allItems.length})`;
+        }
+
+        document.getElementById('add-bag-item-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const input = document.getElementById('new-bag-item');
+            const text = input.value.trim();
+            if (!text) return;
+            bagData[currentBagTab].push({ id: Date.now(), text, checked: false });
+            input.value = '';
+            saveBagData();
+            renderBagList();
+        });
+
+        // --- 5. Kasılma (Sancı) Sayacı ---
+        let isContracting = false;
+        let timerInterval = null;
+        let currentStartTime = null;
+        const savedTimer = loadJSON('sefkatli_contractions_en_v1', {});
+        let lastStartTime = savedTimer.lastStartTime || null;
+        let contractions = Array.isArray(savedTimer.contractions) ? savedTimer.contractions : [];
+
+        function saveContractions() {
+            saveJSON('sefkatli_contractions_en_v1', { lastStartTime, contractions });
+        }
+
+        function formatSeconds(sec) {
+            const m = String(Math.floor(sec / 60)).padStart(2, '0');
+            const s = String(sec % 60).padStart(2, '0');
+            return `${m}:${s}`;
+        }
+
+        function toggleContraction() {
+            const btn = document.getElementById('timer-toggle-btn');
+            const status = document.getElementById('timer-status');
+            const display = document.getElementById('timer-display');
+
+            if (!isContracting) {
+                isContracting = true;
+                currentStartTime = Date.now();
+                btn.textContent = 'Contraction Over (Stop)';
+                btn.classList.remove('bg-sage', 'hover:bg-sage-dark');
+                btn.classList.add('bg-blush', 'hover:bg-blush-dark');
+                status.textContent = 'Contraction in progress...';
+                status.classList.add('text-blush-dark');
+
+                timerInterval = setInterval(() => {
+                    display.textContent = formatSeconds(Math.floor((Date.now() - currentStartTime) / 1000));
+                }, 1000);
+            } else {
+                isContracting = false;
+                clearInterval(timerInterval);
+                const duration = Math.max(1, Math.floor((Date.now() - currentStartTime) / 1000));
+                const intervalText = lastStartTime ? `${Math.max(1, Math.round((currentStartTime - lastStartTime) / 60000))} min apart` : 'First record';
+                lastStartTime = currentStartTime;
+
+                contractions.unshift({
+                    time: new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }),
+                    duration: formatSeconds(duration),
+                    interval: intervalText
+                });
+
+                btn.textContent = 'Start Contraction';
+                btn.classList.add('bg-sage', 'hover:bg-sage-dark');
+                btn.classList.remove('bg-blush', 'hover:bg-blush-dark');
+                status.textContent = 'Ready';
+                status.classList.remove('text-blush-dark');
+                display.textContent = '00:00';
+                saveContractions();
+                renderContractions();
+            }
+        }
+
+        function renderContractions() {
+            const container = document.getElementById('contraction-history');
+            if (contractions.length === 0) {
+                container.innerHTML = '<p class="text-cocoa-muted text-xs italic py-4 text-center">No records yet.</p>';
+                return;
+            }
+            container.innerHTML = contractions.slice(0, 6).map(c => `
+                <div class="flex items-center justify-between px-4 py-2.5 rounded-xl bg-cream border border-creamDark">
+                    <span class="font-bold text-cocoa">${c.time}</span>
+                    <span class="text-sage-dark font-semibold">Length: ${c.duration}</span>
+                    <span class="text-xs text-cocoa-muted">${c.interval}</span>
+                </div>
+            `).join('');
+        }
+
+        function resetContractions() {
+            if (isContracting) toggleContraction();
+            contractions = [];
+            lastStartTime = null;
+            saveContractions();
+            renderContractions();
+        }
+
+        // Başlangıç Yüklemeleri
+        renderBagList();
+        renderContractions();
+        switchBabyTab('0-3');
+    </script>
+</body>
+</html>

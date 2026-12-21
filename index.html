@@ -8,7 +8,9 @@
     <meta name="description" content="Hamilelik, doğum ve yenidoğan dönemi için WHO, Cochrane, TND ve T.C. Sağlık Bakanlığı kaynaklarına dayalı Türkçe rehber.">
 
     <!-- Derlenmiş Tailwind CSS (npm run build:css) -->
-    <link rel="stylesheet" href="assets/site.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <link rel="alternate" hreflang="tr" href="/">
+    <link rel="alternate" hreflang="en" href="/en/">
     <!-- Google Fonts: Lora (Serif) & Nunito (Sans-Serif) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,6 +50,9 @@
                     <a href="#araclar" class="hover:text-sage-dark transition-colors">Araçlar</a>
                     <a href="#kaynakca" class="hover:text-sage-dark transition-colors">Kaynakça</a>
                 </nav>
+
+                <!-- Dil Seçimi -->
+                <a href="/en/" hreflang="en" lang="en" aria-label="English version" class="ml-auto lg:ml-6 mr-2 lg:mr-0 px-3 py-2 rounded-xl text-sm font-bold text-sage-dark border border-sage/30 hover:bg-sage-light transition-colors">EN</a>
 
                 <!-- Mobil Hamburger Butonu -->
                 <button id="mobile-menu-btn" aria-label="Menüyü Aç" class="lg:hidden p-2.5 rounded-xl text-cocoa hover:bg-creamDark transition-colors">
@@ -536,7 +541,7 @@
                 { icon: '🩹', title: 'Bakım & İlk Kontrol', desc: 'Göbek kordonu kuru ve açık tutulmalıdır. Güvenli uyku için her uykuda sırt üstü (ABC kuralı) yatış uygulanmalıdır.' }
             ],
             '4-11': [
-                { icon: '🌙', title: 'WHO Uyku Süresi: 12–16 Saat', desc: '4–11 aylık bebekler için gündüz şekerlemeleri dahil günde toplam 12–16 saat uyku önerilir. Oda sıcaklığı 18–22°C olmalıdır.' },
+                { icon: '🌙', title: 'WHO Uyku Süresi: 12–16 Saat', desc: '4–11 aylık bebekler için gündüz şekerlemeleri dahil günde toplam 12–16 saat uyku önerilir. Oda serin tutulmalıdır (genellikle 18–22°C önerilir).' },
                 { icon: '🧸', title: 'Gelişim & Güvenlik', desc: 'Dönme ve oturma hareketleri başladığından beşik içinde yastık, oyuncak ve kenar koruyucu bulundurulmamalıdır.' }
             ],
             '12-24': [
